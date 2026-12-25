@@ -1,5 +1,5 @@
 Index,Spot Chart,5m,15m,1h,1d,Spot Price,Signal,Actionable Option,Option TV Search
-Sensex,https://www.tradingview.com/chart/?symbol=NSE:SENSEX,,30.69,33.12,50.84,,Data Error,N/A,https://www.tradingview.com/chart/?symbol=NSE:SENSEX
+Nifty 50,https://www.tradingview.com/chart/?symbol=NSE:NIFTY,,34.79,36.51,50.06,,Data Error,N/A,https://www.tradingview.com/chart/?symbol=NSE:NIFTY
+Sensex,https://www.tradingview.com/chart/?symbol=NSE:SENSEX,29.2,30.69,33.12,50.84,82141.19,Mixed / Neutral,No Bias - Avoid Trade,https://www.tradingview.com/chart/?symbol=NSE:SENSEX
 Bank Nifty,https://www.tradingview.com/chart/?symbol=NSE:BANKNIFTY,51.07,50.94,44.38,53.16,62913.95,Mixed / Neutral,No Bias - Avoid Trade,https://www.tradingview.com/chart/?symbol=NSE:BANKNIFTY
-Nifty 50,https://www.tradingview.com/chart/?symbol=NSE:NIFTY,30.15,34.79,36.51,50.06,25263.35,Mixed / Neutral,No Bias - Avoid Trade,https://www.tradingview.com/chart/?symbol=NSE:NIFTY
 Bankex,https://www.tradingview.com/chart/?symbol=NSE:BANKEX,,,,,,Data Error,N/A,https://www.tradingview.com/chart/?symbol=NSE:BANKEX
