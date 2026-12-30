@@ -1,5 +1,5 @@
 Index,Spot Chart,5m,15m,1h,1d,Spot Price,Signal,Actionable Option,Option TV Search
-Nifty 50,https://www.tradingview.com/chart/?symbol=NSE:NIFTY,34.56,37.27,39.11,49.97,25223.3,FULL BEARISH 🔴,PE (ATM: 25200 | OTM: 25150),https://www.tradingview.com/symbols/search/?q=NIFTY%2025200%20PE
-Bank Nifty,https://www.tradingview.com/chart/?symbol=NSE:BANKNIFTY,31.03,53.4,49.82,52.37,62803.4,Mixed / Neutral,No Bias - Avoid Trade,https://www.tradingview.com/chart/?symbol=NSE:BANKNIFTY
-Sensex,https://www.tradingview.com/chart/?symbol=NSE:SENSEX,34.7,33.52,34.39,50.63,81906.22,Mixed / Neutral,No Bias - Avoid Trade,https://www.tradingview.com/chart/?symbol=NSE:SENSEX
+Bank Nifty,https://www.tradingview.com/chart/?symbol=NSE:BANKNIFTY,39.37,44.07,45.7,52.21,62719.8,Mixed / Neutral,No Bias - Avoid Trade,https://www.tradingview.com/chart/?symbol=NSE:BANKNIFTY
+Nifty 50,https://www.tradingview.com/chart/?symbol=NSE:NIFTY,34.79,39.43,35.1,49.76,25149.35,FULL BEARISH 🔴,PE (ATM: 25150 | OTM: 25100),https://www.tradingview.com/symbols/search/?q=NIFTY%2025150%20PE
+Sensex,https://www.tradingview.com/chart/?symbol=NSE:SENSEX,31.39,36.41,30.38,50.52,81642.69,Mixed / Neutral,No Bias - Avoid Trade,https://www.tradingview.com/chart/?symbol=NSE:SENSEX
 Bankex,https://www.tradingview.com/chart/?symbol=NSE:BANKEX,,,,,,Data Error,N/A,https://www.tradingview.com/chart/?symbol=NSE:BANKEX
